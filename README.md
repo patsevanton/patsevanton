@@ -160,19 +160,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
+- [feat: роль excalidraw — канвас в Docker Compose и MCP](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/73) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
+- [feat: добавление hcledit, sshuttle, croc и cdncheck в плейбук](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/72) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
+- [docs: уточнение про публикацию на PyPI](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/71) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
 - [docs: обновление статусов issue и подсказки про PR](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/70) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
 - [docs: отказ от тестов ноутбука, скриншотов и OCR в not-install](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/69) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [feat: добавление OOB-, JWT- и GraphQL-утилит в плейбук](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/68) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [feat: sentry CLI со сверкой sha256 и скилл sentry-cli](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/67) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [feat: добавление httpx, dnsx, naabu и dalfox в recon-цепочку](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/66) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (1 day ago)
 
 ### ⭐ Recent Stars
 
-- [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) - Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize (today)
-- [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) - 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier. (1 day ago)
-- [miladbeigi/vaultui](https://github.com/miladbeigi/vaultui) - A k9s-inspired terminal UI for HashiCorp Vault — browse secrets, policies, auth methods, PKI, Transit, and Identity engines without leaving your terminal. (1 day ago)
-- [getsentry/toolkit](https://github.com/getsentry/toolkit) - Agentic tooling for Sentry (2 days ago)
-- [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) - Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in (2 days ago)
+- [Keutonim/VulnDog](https://github.com/Keutonim/VulnDog) - A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k CVE/CWE/exploit records — so you stop scrolling and start digging. Zero deps, stdlib Python, offline KB, advisory candidates only — never findings. (today)
+- [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents (today)
+- [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) - herdr desktop app (today)
+- [benbaptist/qemuweb](https://github.com/benbaptist/qemuweb) -  (today)
+- [q-controller/qcontroller](https://github.com/q-controller/qcontroller) - qcontroller is a flexible, API-driven tool for managing QEMU-based virtual machine instances (today)
 
 ### 👯 Check out some of my recent followers
 
