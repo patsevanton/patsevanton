@@ -152,19 +152,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [terraform-yacloud-modules/terraform-yandex-function](https://github.com/terraform-yacloud-modules/terraform-yandex-function) - Terraform module to manage Function resources within the Yandex.Cloud. (today)
+- [patsevanton/holmesgpt-mem0-qdrant-radar](https://github.com/patsevanton/holmesgpt-mem0-qdrant-radar) -  (today)
 - [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v36.1.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
+- [terraform-yacloud-modules/terraform-yandex-nlb](https://github.com/terraform-yacloud-modules/terraform-yandex-nlb) - Terraform module to manage Network Load Balancer resources within the Yandex.Cloud. (today)
 - [terraform-yacloud-modules/terraform-yandex-placement-group](https://github.com/terraform-yacloud-modules/terraform-yandex-placement-group) - Placement Group (today)
-- [terraform-yacloud-modules/terraform-yandex-kubernetes](https://github.com/terraform-yacloud-modules/terraform-yandex-kubernetes) - Terraform module to manage Kubernetes (K8S) resources within the Yandex.Cloud. (today)
-- [terraform-yacloud-modules/terraform-yandex-mdb-mysql](https://github.com/terraform-yacloud-modules/terraform-yandex-mdb-mysql) - Terraform module to manage a MySQL cluster resources within the Yandex.Cloud. (today)
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
 
 ### 🔨 My recent Pull Requests
 
-- [docs: замеры Sentinel вместо призыва сравнивать failover и накладные расходы](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/20) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [feat: обновление Percona до 18.7.1 и результаты живого прогона](https://github.com/patsevanton/k8s-postgresql-lab/pull/2) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [docs: удаление лишних пунктов ограничений стенда](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/19) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [feat: обновление Redis 8.12.0 и Valkey 9.2.1, фикс nodeConfVolume и 16 ГБ](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/18) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [Стенд сравнения PostgreSQL в Kubernetes](https://github.com/patsevanton/k8s-postgresql-lab/pull/1) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [fix: исправление ошибок e2e-набора по итогам прогона на стенде](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/32) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [feat: e2e-набор для пяти вариантов — pr-режим и отказ мастера](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/31) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [feat: перенос Kafka на Strimzi](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/5) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
+- [feat: автоматическое развёртывание демо-клиентов](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/4) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
+- [docs: дизайн e2e-набора с DNS-матрицей и настройки антиаффинности и DNS](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/30) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 
 ### ⭐ Recent Stars
 
