@@ -152,27 +152,27 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
-- [terraform-yacloud-modules/terraform-yandex-iam](https://github.com/terraform-yacloud-modules/terraform-yandex-iam) - Terraform module to manage IAM resources within the Yandex.Cloud. (6 days ago)
-- [groundhog2k/helm-charts](https://github.com/groundhog2k/helm-charts) - Helm charts for open source applications - ready to use for deployment on Kubernetes (6 days ago)
-- [terraform-yacloud-modules/terraform-yandex-instance-group](https://github.com/terraform-yacloud-modules/terraform-yandex-instance-group) - Terraform module to manage Compute Instance Group resources within the Yandex.Cloud. (1 week ago)
-- [terraform-yacloud-modules/terraform-yandex-kms](https://github.com/terraform-yacloud-modules/terraform-yandex-kms) - Terraform module to manage KMS resources within the Yandex.Cloud. (1 week ago)
+- [terraform-yacloud-modules/terraform-yandex-function](https://github.com/terraform-yacloud-modules/terraform-yandex-function) - Terraform module to manage Function resources within the Yandex.Cloud. (today)
+- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v36.1.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
+- [terraform-yacloud-modules/terraform-yandex-placement-group](https://github.com/terraform-yacloud-modules/terraform-yandex-placement-group) - Placement Group (today)
+- [terraform-yacloud-modules/terraform-yandex-kubernetes](https://github.com/terraform-yacloud-modules/terraform-yandex-kubernetes) - Terraform module to manage Kubernetes (K8S) resources within the Yandex.Cloud. (today)
+- [terraform-yacloud-modules/terraform-yandex-mdb-mysql](https://github.com/terraform-yacloud-modules/terraform-yandex-mdb-mysql) - Terraform module to manage a MySQL cluster resources within the Yandex.Cloud. (today)
 
 ### 🔨 My recent Pull Requests
 
-- [feat: роль excalidraw — канвас в Docker Compose и MCP](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/73) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (1 day ago)
-- [feat: добавление hcledit, sshuttle, croc и cdncheck в плейбук](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/72) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (1 day ago)
-- [docs: уточнение про публикацию на PyPI](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/71) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (1 day ago)
-- [docs: обновление статусов issue и подсказки про PR](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/70) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (1 day ago)
-- [docs: отказ от тестов ноутбука, скриншотов и OCR в not-install](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/69) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (1 day ago)
+- [docs: замеры Sentinel вместо призыва сравнивать failover и накладные расходы](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/20) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [feat: обновление Percona до 18.7.1 и результаты живого прогона](https://github.com/patsevanton/k8s-postgresql-lab/pull/2) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: удаление лишних пунктов ограничений стенда](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/19) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [feat: обновление Redis 8.12.0 и Valkey 9.2.1, фикс nodeConfVolume и 16 ГБ](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/18) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [Стенд сравнения PostgreSQL в Kubernetes](https://github.com/patsevanton/k8s-postgresql-lab/pull/1) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 
 ### ⭐ Recent Stars
 
+- [sepiol026-wq/Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations. (today)
 - [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed. (today)
 - [Keutonim/VulnDog](https://github.com/Keutonim/VulnDog) - A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k CVE/CWE/exploit records — so you stop scrolling and start digging. Zero deps, stdlib Python, offline KB, advisory candidates only — never findings. (1 day ago)
 - [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents (1 day ago)
 - [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) - herdr desktop app (1 day ago)
-- [benbaptist/qemuweb](https://github.com/benbaptist/qemuweb) -  (1 day ago)
 
 ### 👯 Check out some of my recent followers
 
