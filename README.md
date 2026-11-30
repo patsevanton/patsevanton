@@ -152,27 +152,27 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/holmesgpt-mem0-qdrant-radar](https://github.com/patsevanton/holmesgpt-mem0-qdrant-radar) -  (today)
-- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v36.1.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
-- [terraform-yacloud-modules/terraform-yandex-nlb](https://github.com/terraform-yacloud-modules/terraform-yandex-nlb) - Terraform module to manage Network Load Balancer resources within the Yandex.Cloud. (today)
-- [terraform-yacloud-modules/terraform-yandex-placement-group](https://github.com/terraform-yacloud-modules/terraform-yandex-placement-group) - Placement Group (today)
-- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
+- [patsevanton/holmesgpt-mem0-qdrant-radar](https://github.com/patsevanton/holmesgpt-mem0-qdrant-radar) -  (1 day ago)
+- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v36.1.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
+- [terraform-yacloud-modules/terraform-yandex-nlb](https://github.com/terraform-yacloud-modules/terraform-yandex-nlb) - Terraform module to manage Network Load Balancer resources within the Yandex.Cloud. (1 day ago)
+- [terraform-yacloud-modules/terraform-yandex-placement-group](https://github.com/terraform-yacloud-modules/terraform-yandex-placement-group) - Placement Group (1 day ago)
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
-- [fix: исправление ошибок e2e-набора по итогам прогона на стенде](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/32) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [feat: e2e-набор для пяти вариантов — pr-режим и отказ мастера](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/31) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [feat: перенос Kafka на Strimzi](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/5) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
-- [feat: автоматическое развёртывание демо-клиентов](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/4) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
-- [docs: дизайн e2e-набора с DNS-матрицей и настройки антиаффинности и DNS](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/30) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [fix: исправление ошибок e2e-набора по итогам прогона на стенде](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/32) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [feat: e2e-набор для пяти вариантов — pr-режим и отказ мастера](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/31) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [feat: перенос Kafka на Strimzi](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/5) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (1 day ago)
+- [feat: автоматическое развёртывание демо-клиентов](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/4) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (1 day ago)
+- [docs: дизайн e2e-набора с DNS-матрицей и настройки антиаффинности и DNS](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/30) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
 
 ### ⭐ Recent Stars
 
-- [sepiol026-wq/Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations. (today)
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed. (today)
-- [Keutonim/VulnDog](https://github.com/Keutonim/VulnDog) - A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k CVE/CWE/exploit records — so you stop scrolling and start digging. Zero deps, stdlib Python, offline KB, advisory candidates only — never findings. (1 day ago)
-- [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents (1 day ago)
-- [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) - herdr desktop app (1 day ago)
+- [sepiol026-wq/Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations. (1 day ago)
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed. (1 day ago)
+- [Keutonim/VulnDog](https://github.com/Keutonim/VulnDog) - A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k CVE/CWE/exploit records — so you stop scrolling and start digging. Zero deps, stdlib Python, offline KB, advisory candidates only — never findings. (2 days ago)
+- [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents (2 days ago)
+- [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) - herdr desktop app (2 days ago)
 
 ### 👯 Check out some of my recent followers
 
