@@ -152,19 +152,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
+- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v36.1.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/holmesgpt-mem0-qdrant-radar](https://github.com/patsevanton/holmesgpt-mem0-qdrant-radar) -  (1 day ago)
-- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v36.1.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
-- [terraform-yacloud-modules/terraform-yandex-nlb](https://github.com/terraform-yacloud-modules/terraform-yandex-nlb) - Terraform module to manage Network Load Balancer resources within the Yandex.Cloud. (1 day ago)
-- [terraform-yacloud-modules/terraform-yandex-placement-group](https://github.com/terraform-yacloud-modules/terraform-yandex-placement-group) - Placement Group (1 day ago)
-- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
+- [fix: исправление ошибок, найденных при e2e-прогоне стенда](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/6) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
+- [feat: добавление dnsdiag, dnspyre, dnslookup и kdig в роль network](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/74) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
+- [feat: e2e-харнесс и исправления по прогону четырёх вариантов](https://github.com/patsevanton/k8s-postgresql-lab/pull/8) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 - [fix: исправление ошибок e2e-набора по итогам прогона на стенде](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/32) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
 - [feat: e2e-набор для пяти вариантов — pr-режим и отказ мастера](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/31) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [feat: перенос Kafka на Strimzi](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/5) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (1 day ago)
-- [feat: автоматическое развёртывание демо-клиентов](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/4) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (1 day ago)
-- [docs: дизайн e2e-набора с DNS-матрицей и настройки антиаффинности и DNS](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/30) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
 
 ### ⭐ Recent Stars
 
@@ -176,8 +176,8 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👯 Check out some of my recent followers
 
+- [sameerahadeajayi-cmd](https://github.com/sameerahadeajayi-cmd)
 - [vadimisakanov](https://github.com/vadimisakanov)
 - [notabiguser](https://github.com/notabiguser)
 - [soul-abhi](https://github.com/soul-abhi)
 - [a4hmad1](https://github.com/a4hmad1)
-- [sebcrown](https://github.com/sebcrown)
