@@ -154,25 +154,25 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 - [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
 - [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v36.1.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/holmesgpt-mem0-qdrant-radar](https://github.com/patsevanton/holmesgpt-mem0-qdrant-radar) -  (1 day ago)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [terraform-yacloud-modules/terraform-yandex-message-queue](https://github.com/terraform-yacloud-modules/terraform-yandex-message-queue) - Terraform module to manage Message Queue resources within the Yandex.Cloud (2 days ago)
 
 ### 🔨 My recent Pull Requests
 
-- [fix: исправление ошибок, найденных при e2e-прогоне стенда](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/6) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
-- [feat: добавление dnsdiag, dnspyre, dnslookup и kdig в роль network](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/74) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [feat: e2e-харнесс и исправления по прогону четырёх вариантов](https://github.com/patsevanton/k8s-postgresql-lab/pull/8) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [fix: исправление ошибок e2e-набора по итогам прогона на стенде](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/32) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [feat: e2e-набор для пяти вариантов — pr-режим и отказ мастера](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/31) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [fix(nginx): match server config ConfigMap name in parent and subchart](https://github.com/sentry-kubernetes/charts/pull/2338) on [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) (today)
+- [fix(nginx): match server config ConfigMap name in parent and subchart](https://github.com/patsevanton/sentry-kubernetes-charts-fork/pull/1) on [patsevanton/sentry-kubernetes-charts-fork](https://github.com/patsevanton/sentry-kubernetes-charts-fork) (today)
+- [docs: описание зон стенда без разговора про квоты](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/7) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
+- [docs: удаление дат прогона из README](https://github.com/patsevanton/k8s-postgresql-lab/pull/9) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: удаление лишней отсылки к ru-central1-f во введении](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/33) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 
 ### ⭐ Recent Stars
 
-- [sepiol026-wq/Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations. (1 day ago)
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed. (1 day ago)
-- [Keutonim/VulnDog](https://github.com/Keutonim/VulnDog) - A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k CVE/CWE/exploit records — so you stop scrolling and start digging. Zero deps, stdlib Python, offline KB, advisory candidates only — never findings. (2 days ago)
-- [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents (2 days ago)
-- [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) - herdr desktop app (2 days ago)
+- [sepiol026-wq/Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations. (2 days ago)
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed. (2 days ago)
+- [Keutonim/VulnDog](https://github.com/Keutonim/VulnDog) - A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k CVE/CWE/exploit records — so you stop scrolling and start digging. Zero deps, stdlib Python, offline KB, advisory candidates only — never findings. (3 days ago)
+- [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents (3 days ago)
+- [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) - herdr desktop app (3 days ago)
 
 ### 👯 Check out some of my recent followers
 
