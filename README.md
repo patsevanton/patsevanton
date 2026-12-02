@@ -152,27 +152,27 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
-- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v36.1.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [terraform-yacloud-modules/terraform-yandex-message-queue](https://github.com/terraform-yacloud-modules/terraform-yandex-message-queue) - Terraform module to manage Message Queue resources within the Yandex.Cloud (2 days ago)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v36.2.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (3 days ago)
 
 ### 🔨 My recent Pull Requests
 
-- [fix(nginx): match server config ConfigMap name in parent and subchart](https://github.com/sentry-kubernetes/charts/pull/2338) on [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) (today)
-- [fix(nginx): match server config ConfigMap name in parent and subchart](https://github.com/patsevanton/sentry-kubernetes-charts-fork/pull/1) on [patsevanton/sentry-kubernetes-charts-fork](https://github.com/patsevanton/sentry-kubernetes-charts-fork) (today)
-- [docs: описание зон стенда без разговора про квоты](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/7) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
-- [docs: удаление дат прогона из README](https://github.com/patsevanton/k8s-postgresql-lab/pull/9) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [docs: удаление лишней отсылки к ru-central1-f во введении](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/33) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: удаление дат прогонов из текста](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/40) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [chore: перевод дисков узлов A и D на network-ssd](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/13) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (1 day ago)
+- [feat: тест отказа зоны и раскладка подов по зонам](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/12) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (1 day ago)
+- [docs: замена CR-манифестов на операторов в описании развёртывания](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/39) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [docs: замена «Helm-значений» и уточнение формулировок](https://github.com/patsevanton/k8s-postgresql-lab/pull/13) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
 
 ### ⭐ Recent Stars
 
-- [sepiol026-wq/Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations. (2 days ago)
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed. (2 days ago)
-- [Keutonim/VulnDog](https://github.com/Keutonim/VulnDog) - A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k CVE/CWE/exploit records — so you stop scrolling and start digging. Zero deps, stdlib Python, offline KB, advisory candidates only — never findings. (3 days ago)
-- [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents (3 days ago)
-- [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) - herdr desktop app (3 days ago)
+- [sepiol026-wq/Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations. (3 days ago)
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed. (3 days ago)
+- [Keutonim/VulnDog](https://github.com/Keutonim/VulnDog) - A local proxy companion for active vulnerability hunting. It watches the requests you send at a bug bounty or pentest target and highlights the ones matching known vuln patterns from 456k CVE/CWE/exploit records — so you stop scrolling and start digging. Zero deps, stdlib Python, offline KB, advisory candidates only — never findings. (4 days ago)
+- [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core) - herdr-core: terminals for coding agents (4 days ago)
+- [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app) - herdr desktop app (4 days ago)
 
 ### 👯 Check out some of my recent followers
 
