@@ -154,17 +154,17 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
+- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
 - [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) - Easily deploy Sentry on your Kubernetes Cluster (2 days ago)
 - [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (3 days ago)
 
 ### 🔨 My recent Pull Requests
 
-- [docs: удаление повторов текста и вводного абзаца об инфраструктуре](https://github.com/patsevanton/k8s-postgresql-lab/pull/23) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [docs: добавление ссылки на PGO в источники](https://github.com/patsevanton/k8s-postgresql-lab/pull/22) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [docs: добавление ссылок на репозитории вариантов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/51) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: добавление ссылок на репозитории проектов](https://github.com/patsevanton/k8s-postgresql-lab/pull/21) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [Замер пропускной способности и обновление чартов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/50) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [feat: профиль 800 событий/с и исправления Kafka, Valkey и нагрузочного теста](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/24) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
+- [perf: расширение нагрузочного набора и фиксация образов digest](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/52) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [feat: перенос Redis в Yandex Managed Valkey](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/23) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
+- [docs: удаление абзаца о дефектах в таблице исключений](https://github.com/patsevanton/k8s-postgresql-lab/pull/27) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: замена пункта о разной цене вариантов таблицей ресурсов](https://github.com/patsevanton/k8s-postgresql-lab/pull/26) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 
 ### ⭐ Recent Stars
 
