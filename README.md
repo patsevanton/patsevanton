@@ -152,27 +152,27 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
 - [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) - Easily deploy Sentry on your Kubernetes Cluster (2 days ago)
 - [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (3 days ago)
 
 ### 🔨 My recent Pull Requests
 
+- [docs: удаление повторов текста и вводного абзаца об инфраструктуре](https://github.com/patsevanton/k8s-postgresql-lab/pull/23) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: добавление ссылки на PGO в источники](https://github.com/patsevanton/k8s-postgresql-lab/pull/22) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: добавление ссылок на репозитории вариантов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/51) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: добавление ссылок на репозитории проектов](https://github.com/patsevanton/k8s-postgresql-lab/pull/21) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 - [Замер пропускной способности и обновление чартов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/50) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [docs: удаление пункта про запрос поддержки PostgreSQL 19 у Zalando](https://github.com/patsevanton/k8s-postgresql-lab/pull/20) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
-- [docs: сокращение разбора CloudPirates до отсутствия failover](https://github.com/patsevanton/k8s-postgresql-lab/pull/19) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
-- [docs: удаление истории исправленных ошибок](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/49) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [docs: удаление упоминаний закрытых issue](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/48) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
 
 ### ⭐ Recent Stars
 
+- [lomalkin/blessh](https://github.com/lomalkin/blessh) -  (today)
 - [truvity/sluis](https://github.com/truvity/sluis) - Identity for infrastructure: the directory hub (who exists, who is in which group) and the token service that turns proofs into tokens under rules (1 day ago)
 - [swamp-club/swamp](https://github.com/swamp-club/swamp) - Stinemates, Watson, Adam, Mahir, Paul  (1 day ago)
 - [maximhq/bifrost](https://github.com/maximhq/bifrost) - Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000&#43; models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS. (2 days ago)
 - [sepiol026-wq/Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations. (5 days ago)
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed. (5 days ago)
 
 ### 👯 Check out some of my recent followers
 
