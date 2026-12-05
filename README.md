@@ -160,19 +160,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
-- [Удаление дефолтных параметров из values.yaml](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/63) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: удаление команд helm install из README](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/62) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: удаление команд установки из шапок values.yaml](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/61) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: вывод содержимого values в README статьи](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/60) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: чистка следов прошлых прогонов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/59) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [Стенд ADE: нагрузка 160 клиентов и исправление пулеров](https://github.com/patsevanton/k8s-postgresql-lab/pull/33) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [feat: managed PostgreSQL и Valkey в трёх зонах и вывод мастера БД из отказавшей зоны](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/32) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
+- [docs: чистка следов прошлых прогонов и висячих отсылок](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/31) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
+- [docs: чистка следов прошлых прогонов и висячих отсылок](https://github.com/patsevanton/k8s-postgresql-lab/pull/32) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [chore: Traefik 43.1.0, провайдер Yandex 0.260.0 и починка мониторинга Grafana](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/30) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
 
 ### ⭐ Recent Stars
 
+- [oleg-vdv/proofbyte](https://github.com/oleg-vdv/proofbyte) - Machine-verifiable compliance evidence: cryptographic inventory (CBOM) for post-quantum migration and tamper-evident AI-agent action logs (today)
 - [lomalkin/blessh](https://github.com/lomalkin/blessh) -  (1 day ago)
 - [truvity/sluis](https://github.com/truvity/sluis) - Identity for infrastructure: the directory hub (who exists, who is in which group) and the token service that turns proofs into tokens under rules (2 days ago)
 - [swamp-club/swamp](https://github.com/swamp-club/swamp) - Stinemates, Watson, Adam, Mahir, Paul  (2 days ago)
 - [maximhq/bifrost](https://github.com/maximhq/bifrost) - Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000&#43; models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS. (3 days ago)
-- [sepiol026-wq/Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations. (6 days ago)
 
 ### 👯 Check out some of my recent followers
 
