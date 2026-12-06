@@ -152,19 +152,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (today)
 - [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
-- [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) - Easily deploy Sentry on your Kubernetes Cluster (4 days ago)
 
 ### 🔨 My recent Pull Requests
 
-- [feat: добавление PDB пулеров с maxUnavailable: 1](https://github.com/patsevanton/k8s-postgresql-lab/pull/48) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [docs: удаление устаревшего прогона 300 событий/с](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/6) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
-- [docs: замена имён узлов зональными метками в README](https://github.com/patsevanton/k8s-postgresql-lab/pull/47) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [docs: уточнение про реплику Redis в описании chaos-эксперимента](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/1) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
-- [Переименование вариантов стенда без префикса postgres](https://github.com/patsevanton/k8s-postgresql-lab/pull/46) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [Усиление нагрузочного профиля и разбор узкого места](https://github.com/patsevanton/k8s-postgresql-lab/pull/73) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [feat: VMCluster вместо VMSingle, PriorityClass мониторинга и drain в e2e](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/69) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [ci: замена actions/checkout на git clone для SHA-256 репозитория](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/16) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
+- [Обновление Kubernetes до 1.35](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/7) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
+- [deps: обновление Yandex Cloud Terraform-провайдера до 0.260.0](https://github.com/patsevanton/k8s-postgresql-lab/pull/71) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 
 ### ⭐ Recent Stars
 
@@ -172,7 +172,7 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping (today)
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) - 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev (today)
 - [oleg-vdv/proofbyte](https://github.com/oleg-vdv/proofbyte) - Machine-verifiable compliance evidence: cryptographic inventory (CBOM) for post-quantum migration and tamper-evident AI-agent action logs (1 day ago)
-- [lomalkin/blessh](https://github.com/lomalkin/blessh) -  (2 days ago)
+- [lomalkin/blessh](https://github.com/lomalkin/blessh) - blessh: SSH over Bluetooth Low Energy (2 days ago)
 
 ### 👯 Check out some of my recent followers
 
