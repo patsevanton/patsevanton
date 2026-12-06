@@ -152,27 +152,27 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) - Easily deploy Sentry on your Kubernetes Cluster (3 days ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
+- [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) - Easily deploy Sentry on your Kubernetes Cluster (4 days ago)
 
 ### 🔨 My recent Pull Requests
 
-- [Стенд ADE: нагрузка 160 клиентов и исправление пулеров](https://github.com/patsevanton/k8s-postgresql-lab/pull/33) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [feat: managed PostgreSQL и Valkey в трёх зонах и вывод мастера БД из отказавшей зоны](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/32) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
-- [docs: чистка следов прошлых прогонов и висячих отсылок](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/31) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
-- [docs: чистка следов прошлых прогонов и висячих отсылок](https://github.com/patsevanton/k8s-postgresql-lab/pull/32) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [chore: Traefik 43.1.0, провайдер Yandex 0.260.0 и починка мониторинга Grafana](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/30) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (today)
+- [docs: correct the GHCR install path and the build-only pull](https://github.com/BaaRai/ARTEX/pull/1039) on [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) (today)
+- [Стенд ADE: нагрузка 160 клиентов и исправление пулеров](https://github.com/patsevanton/k8s-postgresql-lab/pull/33) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
+- [feat: managed PostgreSQL и Valkey в трёх зонах и вывод мастера БД из отказавшей зоны](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/32) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (1 day ago)
+- [docs: чистка следов прошлых прогонов и висячих отсылок](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic/pull/31) on [patsevanton/sentry-v29-yc-k8s-elastic](https://github.com/patsevanton/sentry-v29-yc-k8s-elastic) (1 day ago)
+- [docs: чистка следов прошлых прогонов и висячих отсылок](https://github.com/patsevanton/k8s-postgresql-lab/pull/32) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
 
 ### ⭐ Recent Stars
 
-- [oleg-vdv/proofbyte](https://github.com/oleg-vdv/proofbyte) - Machine-verifiable compliance evidence: cryptographic inventory (CBOM) for post-quantum migration and tamper-evident AI-agent action logs (today)
-- [lomalkin/blessh](https://github.com/lomalkin/blessh) -  (1 day ago)
-- [truvity/sluis](https://github.com/truvity/sluis) - Identity for infrastructure: the directory hub (who exists, who is in which group) and the token service that turns proofs into tokens under rules (2 days ago)
-- [swamp-club/swamp](https://github.com/swamp-club/swamp) - Stinemates, Watson, Adam, Mahir, Paul  (2 days ago)
-- [maximhq/bifrost](https://github.com/maximhq/bifrost) - Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000&#43; models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS. (3 days ago)
+- [oleg-vdv/proofbyte](https://github.com/oleg-vdv/proofbyte) - Machine-verifiable compliance evidence: cryptographic inventory (CBOM) for post-quantum migration and tamper-evident AI-agent action logs (1 day ago)
+- [lomalkin/blessh](https://github.com/lomalkin/blessh) -  (2 days ago)
+- [truvity/sluis](https://github.com/truvity/sluis) - Identity for infrastructure: the directory hub (who exists, who is in which group) and the token service that turns proofs into tokens under rules (3 days ago)
+- [swamp-club/swamp](https://github.com/swamp-club/swamp) - Stinemates, Watson, Adam, Mahir, Paul  (3 days ago)
+- [maximhq/bifrost](https://github.com/maximhq/bifrost) - Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000&#43; models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS. (4 days ago)
 
 ### 👯 Check out some of my recent followers
 
