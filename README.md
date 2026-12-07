@@ -152,19 +152,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
+- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) -  (today)
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
-- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 day ago)
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (1 day ago)
-- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
 
 ### 🔨 My recent Pull Requests
 
-- [feat: tolerationSeconds, preflight по квотам и третий способ отказа зоны](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/17) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
-- [Усиление нагрузочного профиля и разбор узкого места](https://github.com/patsevanton/k8s-postgresql-lab/pull/73) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
-- [feat: VMCluster вместо VMSingle, PriorityClass мониторинга и drain в e2e](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/69) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [ci: замена actions/checkout на git clone для SHA-256 репозитория](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/16) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (1 day ago)
-- [Обновление Kubernetes до 1.35](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/7) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (1 day ago)
+- [fix: согласование квоты зоны E и уточнение замеров теста отказа](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/18) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
+- [feat: разрешение fake-IP адресов registry и releases в egress-guard NORA](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/84) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
+- [fix: запуск backup e2e и обновление компонентов](https://github.com/patsevanton/k8s-postgresql-lab/pull/74) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [Переход на ванильный PostgreSQL и YAML-пулер PgDog](https://github.com/patsevanton/k8s-postgresql-pooler-lab/pull/2) on [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) (today)
+- [feat: стенд для проверки пулеров PostgreSQL](https://github.com/patsevanton/k8s-postgresql-pooler-lab/pull/1) on [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) (today)
 
 ### ⭐ Recent Stars
 
