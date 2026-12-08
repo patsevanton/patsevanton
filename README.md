@@ -152,19 +152,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
 - [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
 - [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
 - [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) -  (1 day ago)
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
-- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
+- [docs: ссылка на статью Фланта о DCS в Zalando](https://github.com/patsevanton/k8s-postgresql-lab/pull/75) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [feat: увеличение node group до 3–4 узлов в зонах A и D](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/20) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
+- [feat: установка Bifrost с systemd-юнитом](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/86) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
 - [feat: переключение guardrails upstream на api.aitunnel.ru](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/85) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
 - [fix: согласование квоты зоны E и уточнение замеров теста отказа](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/18) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (1 day ago)
-- [feat: разрешение fake-IP адресов registry и releases в egress-guard NORA](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/84) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (1 day ago)
-- [fix: запуск backup e2e и обновление компонентов](https://github.com/patsevanton/k8s-postgresql-lab/pull/74) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
-- [Переход на ванильный PostgreSQL и YAML-пулер PgDog](https://github.com/patsevanton/k8s-postgresql-pooler-lab/pull/2) on [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) (1 day ago)
 
 ### ⭐ Recent Stars
 
