@@ -152,27 +152,27 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
-- [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) -  (1 day ago)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (2 days ago)
+- [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) -  (2 days ago)
 
 ### 🔨 My recent Pull Requests
 
-- [docs: ссылка на статью Фланта о DCS в Zalando](https://github.com/patsevanton/k8s-postgresql-lab/pull/75) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [feat: увеличение node group до 3–4 узлов в зонах A и D](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/20) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
-- [feat: установка Bifrost с systemd-юнитом](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/86) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [feat: переключение guardrails upstream на api.aitunnel.ru](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/85) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [fix: согласование квоты зоны E и уточнение замеров теста отказа](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/18) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (1 day ago)
+- [deps: обновление провайдера Yandex Cloud и образа Percona](https://github.com/patsevanton/k8s-postgresql-lab/pull/77) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [e2e: сценарий отказа зоны](https://github.com/patsevanton/k8s-postgresql-lab/pull/76) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: ссылка на статью Фланта о DCS в Zalando](https://github.com/patsevanton/k8s-postgresql-lab/pull/75) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
+- [feat: увеличение node group до 3–4 узлов в зонах A и D](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/20) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (1 day ago)
+- [feat: установка Bifrost с systemd-юнитом](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/86) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (1 day ago)
 
 ### ⭐ Recent Stars
 
-- [FunnyWolf/agentic-soc-platform](https://github.com/FunnyWolf/agentic-soc-platform) - Agentic SOC Platform: A powerful, flexible, open-source, and agent-centric automated security operations platform (AI SOC) (2 days ago)
-- [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping (2 days ago)
-- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) - 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev (2 days ago)
-- [oleg-vdv/proofbyte](https://github.com/oleg-vdv/proofbyte) - Machine-verifiable compliance evidence: cryptographic inventory (CBOM) for post-quantum migration and tamper-evident AI-agent action logs (3 days ago)
-- [lomalkin/blessh](https://github.com/lomalkin/blessh) - blessh: SSH over Bluetooth Low Energy (4 days ago)
+- [FunnyWolf/agentic-soc-platform](https://github.com/FunnyWolf/agentic-soc-platform) - Agentic SOC Platform: A powerful, flexible, open-source, and agent-centric automated security operations platform (AI SOC) (3 days ago)
+- [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping (3 days ago)
+- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) - 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev (3 days ago)
+- [oleg-vdv/proofbyte](https://github.com/oleg-vdv/proofbyte) - Machine-verifiable compliance evidence: cryptographic inventory (CBOM) for post-quantum migration and tamper-evident AI-agent action logs (4 days ago)
+- [lomalkin/blessh](https://github.com/lomalkin/blessh) - blessh: SSH over Bluetooth Low Energy (5 days ago)
 
 ### 👯 Check out some of my recent followers
 
