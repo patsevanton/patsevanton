@@ -153,26 +153,26 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 ### 👷 Check out what I'm currently working on
 
 - [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
-- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
-- [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) -  (1 day ago)
-- [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) - Easily deploy Sentry on your Kubernetes Cluster (1 day ago)
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
+- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (1 day ago)
+- [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) -  (2 days ago)
+- [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) - Easily deploy Sentry on your Kubernetes Cluster (2 days ago)
 
 ### 🔨 My recent Pull Requests
 
-- [chore: обновление компонентов и concurrency для правил vmalert](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/8) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
-- [Перевод стенда на зоны a, d, e и обновление компонентов](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/7) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
-- [docs: перенос отчётов по #6 и #73 в заменяющие #78 и #77](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/79) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [chore: обновление компонентов (Redis 8.12.2, Valkey 9.2.2, Yandex provider 0.263)](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/76) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [docs: расчёт ёмкости при отказе зоны вместо совета сокращать варианты](https://github.com/patsevanton/k8s-postgresql-lab/pull/86) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
+- [ci: running chart template tests on every pull request](https://github.com/sentry-kubernetes/charts/pull/2359) on [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) (today)
+- [ci: running chart template tests on every pull request](https://github.com/patsevanton/sentry-kubernetes-charts-fork/pull/2) on [patsevanton/sentry-kubernetes-charts-fork](https://github.com/patsevanton/sentry-kubernetes-charts-fork) (today)
+- [fix: выключение шумных правил guardrails по данным аудита](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/91) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
+- [fix: node group 14, кэши vmstorage, сбор CPU/MEM в снапшотах](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/9) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (1 day ago)
+- [chore: обновление компонентов и concurrency для правил vmalert](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/8) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (1 day ago)
 
 ### ⭐ Recent Stars
 
-- [oh-my-mermaid/oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid) - Turn complex codebases into clear, navigable architecture diagrams with Claude Code. (today)
-- [rustrak/rustrak](https://github.com/rustrak/rustrak) - Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL. (1 day ago)
-- [Dushnilin/tachyon](https://github.com/Dushnilin/tachyon) - The Swiss Army knife of OpenWrt networking - sing-box proxy, DPI bypass, Telegram control, atomic self-healing, and per-device routing - all managed from a single Web UI (2 days ago)
-- [xerj-org/xerj](https://github.com/xerj-org/xerj) - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora. (2 days ago)
-- [FunnyWolf/agentic-soc-platform](https://github.com/FunnyWolf/agentic-soc-platform) - Agentic SOC Platform: A powerful, flexible, open-source, and agent-centric automated security operations platform (AI SOC) (5 days ago)
+- [oh-my-mermaid/oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid) - Turn complex codebases into clear, navigable architecture diagrams with Claude Code. (1 day ago)
+- [rustrak/rustrak](https://github.com/rustrak/rustrak) - Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL. (2 days ago)
+- [Dushnilin/tachyon](https://github.com/Dushnilin/tachyon) - The Swiss Army knife of OpenWrt networking - sing-box proxy, DPI bypass, Telegram control, atomic self-healing, and per-device routing - all managed from a single Web UI (3 days ago)
+- [xerj-org/xerj](https://github.com/xerj-org/xerj) - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora. (3 days ago)
+- [FunnyWolf/agentic-soc-platform](https://github.com/FunnyWolf/agentic-soc-platform) - Agentic SOC Platform: A powerful, flexible, open-source, and agent-centric automated security operations platform (AI SOC) (6 days ago)
 
 ### 👯 Check out some of my recent followers
 
