@@ -153,26 +153,26 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 ### 👷 Check out what I'm currently working on
 
 - [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
-- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 day ago)
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
-- [sentry-kubernetes/charts](https://github.com/sentry-kubernetes/charts) - Easily deploy Sentry on your Kubernetes Cluster (1 day ago)
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
 
 ### 🔨 My recent Pull Requests
 
-- [test: фиксация закрытия алертов и сценария отказа зоны под нагрузкой](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/27) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
-- [docs: потеря региона и бэкапы вне провайдера не тестируются](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/26) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
-- [test: замеры отказа зоны и обновление компонентов Sentry 37.1.1](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/24) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (1 day ago)
-- [docs: ссылки на issue в README и дополнение раздела «Issue»](https://github.com/patsevanton/k8s-postgresql-lab/pull/92) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
-- [docs: таблица размера пула и удаление колонки «Файл» из таблиц PDB](https://github.com/patsevanton/k8s-postgresql-lab/pull/91) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
+- [выбор класса vmks-critical для мониторинга](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/15) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [удаление superpowers и приоритеты мониторинга vmks](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/14) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [Поднятие Kubernetes 1.33 → 1.35 в обоих кластерах](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/13) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [Исправление дашборда Cilium и плана установки под зоны a, d, e](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/12) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [monitoring: приведение vmks-values к эталону по control-plane и search-лимитам](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/35) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
 
 ### ⭐ Recent Stars
 
+- [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60&#43; languages. (today)
 - [netcuter/Hexstrike-AI](https://github.com/netcuter/Hexstrike-AI) - HexStrike AI MCP Agents is an advanced MCP server that lets local AI agents autonomously run 150&#43; cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. (1 day ago)
 - [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150&#43; cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. (1 day ago)
 - [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) - Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0) (1 day ago)
 - [oh-my-mermaid/oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid) - Turn complex codebases into clear, navigable architecture diagrams with Claude Code. (2 days ago)
-- [rustrak/rustrak](https://github.com/rustrak/rustrak) - Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL. (3 days ago)
 
 ### 👯 Check out some of my recent followers
 
