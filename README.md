@@ -152,19 +152,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
 - [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
-- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (1 day ago)
 - [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
-- [monitoring: дедупликация kube_*, DNS-матрица и redis_exporter 1.100.0](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/96) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [monitoring: снятие лейбла instance у kube-state-metrics для дедупликации](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/38) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (1 day ago)
-- [monitoring: зональный spread для VMAgent и HA для kube-state-metrics](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/36) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (1 day ago)
-- [ci: проверка манифестов через kubeconform и yamllint](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/16) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (1 day ago)
-- [выбор класса vmks-critical для мониторинга](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/15) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (1 day ago)
+- [feat: возврат nlb-disable и доработка мониторинга](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/21) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [chore: обновление CloudPirates 0.42.6, Traefik 43.3.0 и провайдера 0.265.0](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/100) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: вынос фактов о стенде в AGENTS.md](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/99) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [monitoring: исправления #37–#42 и обновление Strimzi 1.4.0](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/43) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
+- [fix: зональная раскладка vmks, HA Traefik и проверка манифестов](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/26) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
 
 ### ⭐ Recent Stars
 
