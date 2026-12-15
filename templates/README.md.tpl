@@ -13,7 +13,12 @@
 
 Hi, welcome to my profile! 👋
 
-I'm a DevOps engineer from Omsk, Russia. Most of my work is around Yandex Cloud: infrastructure as code with Terraform and Ansible, Kubernetes clusters, GitOps with FluxCD, and observability with VictoriaMetrics, VictoriaLogs and Grafana.
+I'm a DevOps engineer from Omsk, Russia, managing the platform infrastructure for a large retail chain in Yandex Cloud. My work focuses on Infrastructure as Code (Terraform, Terragrunt, Ansible), Kubernetes clusters, managed databases, networking, and GitOps with FluxCD.
+Here is the core stack I deploy and maintain:
+• Security & Access: Falco, HashiCorp Vault, external-secrets, Keycloak, cert-manager
+• Observability & FinOps: VictoriaMetrics, VictoriaLogs, Prometheus, Grafana, Alertmanager, Sentry (self-hosted with Snuba), Pyroscope, Coroot, KRR, OpenCost, pgSCV
+• Data & Streaming: Managed PostgreSQL, Valkey, ClickHouse (with Keeper), Kafka (with Kafbat UI and Mirror), Elasticsearch/Kibana, Qdrant
+• Networking & Platform: Istio, Cilium, Consul, ingress-nginx, GOST-proxy, NLB, Harbor, GitLab Runner
 
 I write about it in my [Telegram channel](https://t.me/notes_devops_engineer) and on [Habr](https://career.habr.com/chemtech).
 
