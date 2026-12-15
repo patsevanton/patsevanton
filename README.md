@@ -162,31 +162,31 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 ### 👷 Check out what I'm currently working on
 
 - [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
 - [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) -  (today)
-- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.1.1 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
-- [fix: реплики системных индексов Elasticsearch и чистка документации](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/27) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
-- [chore: обновление провайдеров, чартов и PgDog до v0.1.68](https://github.com/patsevanton/k8s-postgresql-pooler-lab/pull/7) on [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) (today)
-- [refactor: перенос Terraform-конфигурации в каталог terraform](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/25) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
-- [e2e: проверка двух копий варианта в разных namespace](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/102) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: расшифровка CR при первом упоминании в README](https://github.com/patsevanton/k8s-postgresql-lab/pull/104) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [chore: обновление prometheus-operator-crds до 34.0.0](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/37) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [fix: issues #28, #29 и установка стенда после переноса Terraform](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/36) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [docs: уточнение причины задержки DNS при отказе зоны и очистка комментариев](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/110) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: ссылка на upstream PR #777 и причина отсутствия панелей Events Stats](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/49) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
+- [refactor: перенос Terraform-конфигурации в каталог terraform](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/35) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
 
 ### ⭐ Recent Stars
 
+- [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust (today)
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team (today)
 - [fluxcd/flux-mirror](https://github.com/fluxcd/flux-mirror) - Flux CLI plugin for mirroring Helm charts and OCI artifacts across registries (today)
 - [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60&#43; languages. (2 days ago)
 - [netcuter/Hexstrike-AI](https://github.com/netcuter/Hexstrike-AI) - HexStrike AI MCP Agents is an advanced MCP server that lets local AI agents autonomously run 150&#43; cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. (3 days ago)
-- [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150&#43; cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. (3 days ago)
-- [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) - Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0) (3 days ago)
 
 ### 👯 Check out some of my recent followers
 
+- [reda126](https://github.com/reda126)
 - [sameerahadeajayi-cmd](https://github.com/sameerahadeajayi-cmd)
 - [vadimisakanov](https://github.com/vadimisakanov)
 - [notabiguser](https://github.com/notabiguser)
 - [soul-abhi](https://github.com/soul-abhi)
-- [a4hmad1](https://github.com/a4hmad1)
