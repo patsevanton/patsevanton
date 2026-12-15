@@ -13,7 +13,12 @@
 
 Hi, welcome to my profile! 👋
 
-I'm a DevOps engineer from Omsk, Russia. Most of my work is around Yandex Cloud: infrastructure as code with Terraform and Ansible, Kubernetes clusters, GitOps with FluxCD, and observability with VictoriaMetrics, VictoriaLogs and Grafana.
+I'm a DevOps engineer from Omsk, Russia, managing the platform infrastructure for a large retail chain in Yandex Cloud. My work focuses on Infrastructure as Code (Terraform, Terragrunt, Ansible), Kubernetes clusters, managed databases, networking, and GitOps with FluxCD.
+Here is the core stack I deploy and maintain:
+• Security & Access: Falco, HashiCorp Vault, external-secrets, Keycloak, cert-manager
+• Observability & FinOps: VictoriaMetrics, VictoriaLogs, Prometheus, Grafana, Alertmanager, Sentry (self-hosted with Snuba), Pyroscope, Coroot, KRR, OpenCost, pgSCV
+• Data & Streaming: Managed PostgreSQL, Valkey, ClickHouse (with Keeper), Kafka (with Kafbat UI and Mirror), Elasticsearch/Kibana, Qdrant
+• Networking & Platform: Istio, Cilium, Consul, ingress-nginx, GOST-proxy, NLB, Harbor, GitLab Runner
 
 I write about it in my [Telegram channel](https://t.me/notes_devops_engineer) and on [Habr](https://career.habr.com/chemtech).
 
@@ -152,27 +157,27 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
+- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.0.0 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
+- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.1.1 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 day ago)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
-- [feat: возврат nlb-disable и доработка мониторинга](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/21) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
-- [chore: обновление CloudPirates 0.42.6, Traefik 43.3.0 и провайдера 0.265.0](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/100) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: вынос фактов о стенде в AGENTS.md](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/99) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [monitoring: исправления #37–#42 и обновление Strimzi 1.4.0](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/43) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
-- [fix: зональная раскладка vmks, HA Traefik и проверка манифестов](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/26) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
+- [e2e: проверка двух копий варианта в разных namespace](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/102) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: расшифровка CR при первом упоминании в README](https://github.com/patsevanton/k8s-postgresql-lab/pull/104) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: удаление Chaos Mesh из документации и архивного отчёта](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/24) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [docs: правка терминологии в README и перенос проверки манифестов в AGENTS.md](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/23) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [feat: возврат nlb-disable и доработка мониторинга](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/21) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (1 day ago)
 
 ### ⭐ Recent Stars
 
-- [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60&#43; languages. (1 day ago)
-- [netcuter/Hexstrike-AI](https://github.com/netcuter/Hexstrike-AI) - HexStrike AI MCP Agents is an advanced MCP server that lets local AI agents autonomously run 150&#43; cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. (2 days ago)
-- [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150&#43; cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. (2 days ago)
-- [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) - Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0) (2 days ago)
-- [oh-my-mermaid/oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid) - Turn complex codebases into clear, navigable architecture diagrams with Claude Code. (3 days ago)
+- [fluxcd/flux-mirror](https://github.com/fluxcd/flux-mirror) - Flux CLI plugin for mirroring Helm charts and OCI artifacts across registries (today)
+- [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60&#43; languages. (2 days ago)
+- [netcuter/Hexstrike-AI](https://github.com/netcuter/Hexstrike-AI) - HexStrike AI MCP Agents is an advanced MCP server that lets local AI agents autonomously run 150&#43; cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. (3 days ago)
+- [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150&#43; cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. (3 days ago)
+- [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) - Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0) (3 days ago)
 
 ### 👯 Check out some of my recent followers
 
