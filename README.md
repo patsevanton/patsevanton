@@ -15,9 +15,13 @@ Hi, welcome to my profile! 👋
 
 I'm a DevOps engineer from Omsk, Russia, managing the platform infrastructure for a large retail chain in Yandex Cloud. My work focuses on Infrastructure as Code (Terraform, Terragrunt, Ansible), Kubernetes clusters, managed databases, networking, and GitOps with FluxCD.
 Here is the core stack I deploy and maintain:
+
 • Security & Access: Falco, HashiCorp Vault, external-secrets, Keycloak, cert-manager
+
 • Observability & FinOps: VictoriaMetrics, VictoriaLogs, Prometheus, Grafana, Alertmanager, Sentry (self-hosted with Snuba), Pyroscope, Coroot, KRR, OpenCost, pgSCV
+
 • Data & Streaming: Managed PostgreSQL, Valkey, ClickHouse (with Keeper), Kafka (with Kafbat UI and Mirror), Elasticsearch/Kibana, Qdrant
+
 • Networking & Platform: Istio, Cilium, Consul, ingress-nginx, GOST-proxy, NLB, Harbor, GitLab Runner
 
 I write about it in my [Telegram channel](https://t.me/notes_devops_engineer) and on [Habr](https://career.habr.com/chemtech).
@@ -157,19 +161,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
+- [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) -  (today)
 - [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.1.1 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
-- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 day ago)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
+- [fix: реплики системных индексов Elasticsearch и чистка документации](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/27) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [chore: обновление провайдеров, чартов и PgDog до v0.1.68](https://github.com/patsevanton/k8s-postgresql-pooler-lab/pull/7) on [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) (today)
+- [refactor: перенос Terraform-конфигурации в каталог terraform](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/25) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
 - [e2e: проверка двух копий варианта в разных namespace](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/102) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 - [docs: расшифровка CR при первом упоминании в README](https://github.com/patsevanton/k8s-postgresql-lab/pull/104) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [docs: удаление Chaos Mesh из документации и архивного отчёта](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/24) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
-- [docs: правка терминологии в README и перенос проверки манифестов в AGENTS.md](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/23) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
-- [feat: возврат nlb-disable и доработка мониторинга](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/21) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (1 day ago)
 
 ### ⭐ Recent Stars
 
