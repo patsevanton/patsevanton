@@ -161,19 +161,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
 - [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (1 day ago)
-- [patsevanton/k8s-postgresql-pooler-lab](https://github.com/patsevanton/k8s-postgresql-pooler-lab) -  (1 day ago)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
+- [feat: адаптация стенда и Valkey к зонам ADF](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/121) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [feat: модельный fallback deepseek-v4.1-flash-1214 на 1017](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/101) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
+- [fix: перевод стенда на зоны a/d/f и SSD-кэш vmselect](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/32) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
+- [fix: фиксация версии nova на v3.12.5 (релиз v3.13.0 без ассетов)](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/100) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
 - [fix: проверка метрик копий в coexistence и возврат лимитов VMKS к дефолтам](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/120) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [docs: приведение дизайна e2e к текущей реализации](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/119) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [docs: разбиение таблицы замеров по профилям и уточнение README](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/118) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [docs: форматирование README](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/116) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [chore: удаление nlb-disable и уточнение формулировок README](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/115) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
 
 ### ⭐ Recent Stars
 
