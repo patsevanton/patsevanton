@@ -169,11 +169,11 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
+- [fix: перенос стенда в ru-central1-f и SSD-диски для квоты HDD](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/38) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
 - [chore: обновление провайдера Yandex до 0.267.0 и зон ADF в e2e](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/122) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 - [feat: перенос стенда в зоны A, D и F](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/50) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
 - [terraform: переход стенда на зоны ADF](https://github.com/patsevanton/k8s-postgresql-lab/pull/112) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 - [feat: адаптация стенда и Valkey к зонам ADF](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/121) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [feat: модельный fallback deepseek-v4.1-flash-1214 на 1017](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/101) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
 
 ### ⭐ Recent Stars
 
