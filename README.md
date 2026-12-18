@@ -185,8 +185,8 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👯 Check out some of my recent followers
 
+- [ehsanrezaiegit](https://github.com/ehsanrezaiegit)
 - [reda126](https://github.com/reda126)
 - [sameerahadeajayi-cmd](https://github.com/sameerahadeajayi-cmd)
 - [vadimisakanov](https://github.com/vadimisakanov)
 - [notabiguser](https://github.com/notabiguser)
-- [soul-abhi](https://github.com/soul-abhi)
