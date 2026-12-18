@@ -163,17 +163,17 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.1.1 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
-- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 day ago)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
-- [deps: обновление StackGres, провайдера Yandex и CRD VictoriaMetrics](https://github.com/patsevanton/k8s-postgresql-lab/pull/114) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [fix: перенос стенда в ru-central1-f и SSD-диски для квоты HDD](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/38) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (1 day ago)
-- [chore: обновление провайдера Yandex до 0.267.0 и зон ADF в e2e](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/122) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [feat: перенос стенда в зоны A, D и F](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/50) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (1 day ago)
-- [terraform: переход стенда на зоны ADF](https://github.com/patsevanton/k8s-postgresql-lab/pull/112) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
+- [docs: уточнение строки про инкрементальный бэкап Barman Cloud](https://github.com/patsevanton/k8s-postgresql-lab/pull/125) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: уточнение проверки целостности WAL в CNPG-плагине](https://github.com/patsevanton/k8s-postgresql-lab/pull/124) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [e2e: ограничение DNS-матрицы redis-cloudpirates и повторная проверка](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/126) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: уточнение формулировок о пулах PgBouncer](https://github.com/patsevanton/k8s-postgresql-lab/pull/120) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: вводный текст о размере пулов перед схемами](https://github.com/patsevanton/k8s-postgresql-lab/pull/119) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 
 ### ⭐ Recent Stars
 
