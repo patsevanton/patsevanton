@@ -169,11 +169,11 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
+- [Замеры пулера, расширение PVC, data-prep и бэкапов на 50 ГиБ (issues #121–#123)](https://github.com/patsevanton/k8s-postgresql-lab/pull/126) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 - [docs: уточнение строки про инкрементальный бэкап Barman Cloud](https://github.com/patsevanton/k8s-postgresql-lab/pull/125) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
 - [docs: уточнение проверки целостности WAL в CNPG-плагине](https://github.com/patsevanton/k8s-postgresql-lab/pull/124) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
 - [e2e: ограничение DNS-матрицы redis-cloudpirates и повторная проверка](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/126) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
 - [docs: уточнение формулировок о пулах PgBouncer](https://github.com/patsevanton/k8s-postgresql-lab/pull/120) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
-- [docs: вводный текст о размере пулов перед схемами](https://github.com/patsevanton/k8s-postgresql-lab/pull/119) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
 
 ### ⭐ Recent Stars
 
