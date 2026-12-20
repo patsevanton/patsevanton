@@ -169,11 +169,11 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
+- [docs: удаление результатов стенда A/D/E и свежие замеры A/D/F](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/141) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 - [docs: устранение нестыковок в документации и комментариях манифестов](https://github.com/patsevanton/k8s-postgresql-lab/pull/139) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 - [docs: дополнение вопросов статьи и сокращение дублирования Chaos Mesh в README](https://github.com/patsevanton/k8s-postgresql-lab/pull/138) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 - [docs: сокращение дублирования E2E-раздела в README](https://github.com/patsevanton/k8s-postgresql-lab/pull/137) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 - [docs: исправление CSI в README и очистка ссылок на внутренние issue](https://github.com/patsevanton/k8s-postgresql-lab/pull/136) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [docs: сокращение дублирования в README и пояснение spread](https://github.com/patsevanton/k8s-postgresql-lab/pull/135) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 
 ### ⭐ Recent Stars
 
