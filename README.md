@@ -169,11 +169,11 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
-- [docs: разделение вопроса о переключении мастера в заключении](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/146) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: единый формат сравнений в заключении](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/145) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: уточнение условий выигрыша valkey-operator](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/143) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [fix: исправление sync-commit, replication slots Percona, max_client_conn и документации (issues 132, 133, 140)](https://github.com/patsevanton/k8s-postgresql-lab/pull/141) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [docs: описание вынужденных VMPodScrape в README](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/142) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: уточнение версий PostgreSQL и заметок о мониторинге](https://github.com/patsevanton/k8s-postgresql-lab/pull/144) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [chore: удаление алертов репликации со стенда](https://github.com/patsevanton/k8s-postgresql-lab/pull/143) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: вынос разделов README в docs и разделение таблицы бизнес-транзакций](https://github.com/patsevanton/k8s-postgresql-lab/pull/142) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [terraform: региональный мастер в трёх зонах](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/154) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: удаление вопроса об актуальных версиях и непопавших проектах](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/151) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 
 ### ⭐ Recent Stars
 
