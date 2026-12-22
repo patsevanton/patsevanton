@@ -169,19 +169,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
-- [docs: разделение таблицы и вынос раздела стенда](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/164) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [chore: обновление groundhog2k 2.5.6 и VMKS 0.101.0, исправление writer сети](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/163) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: вынос версий PostgreSQL из таблицы «Что разворачивается»](https://github.com/patsevanton/k8s-postgresql-lab/pull/147) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [feat: проверка skills на индикаторы вредоносных кампаний](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/106) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [docs: уточнение описания anti-affinity пулера Percona](https://github.com/patsevanton/k8s-postgresql-lab/pull/146) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: замена инфинитивов в разделах отказов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/175) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: уточнение разделов о Chaos Mesh](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/174) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: сокращение абзаца о e2e в разделе «Отказоустойчивость»](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/173) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: перенос итога e2e в e2e/README.md](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/172) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: объединение методик и замеров сценариев в подразделы](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/171) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 
 ### ⭐ Recent Stars
 
+- [annetutil/annet](https://github.com/annetutil/annet) - Python network automation framework for generating, diffing, and deploying multi-vendor device configurations from NetBox and other Sources of Truth. (today)
 - [google-research/harness2](https://github.com/google-research/harness2) -  (3 days ago)
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust (1 week ago)
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team (1 week ago)
 - [fluxcd/flux-mirror](https://github.com/fluxcd/flux-mirror) - Flux CLI plugin for mirroring Helm charts and OCI artifacts across registries (1 week ago)
-- [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60&#43; languages. (1 week ago)
 
 ### 👯 Check out some of my recent followers
 
