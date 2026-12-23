@@ -177,11 +177,11 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### ⭐ Recent Stars
 
+- [mokevnin/dbcleaner](https://github.com/mokevnin/dbcleaner) - Put a PostgreSQL database back to its baseline after each Go test: transaction, truncation and deletion strategies (today)
+- [jdx/mise](https://github.com/jdx/mise) - dev tools, env vars, task runner (today)
 - [annetutil/annet](https://github.com/annetutil/annet) - Python network automation framework for generating, diffing, and deploying multi-vendor device configurations from NetBox and other Sources of Truth. (1 day ago)
 - [google-research/harness2](https://github.com/google-research/harness2) -  (4 days ago)
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust (1 week ago)
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team (1 week ago)
-- [fluxcd/flux-mirror](https://github.com/fluxcd/flux-mirror) - Flux CLI plugin for mirroring Helm charts and OCI artifacts across registries (1 week ago)
 
 ### 👯 Check out some of my recent followers
 
