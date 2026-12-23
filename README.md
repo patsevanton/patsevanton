@@ -161,24 +161,24 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (2 days ago)
-- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.1.1 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (5 days ago)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (3 days ago)
+- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.1.1 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (6 days ago)
 
 ### 🔨 My recent Pull Requests
 
-- [docs: замена инфинитивов в разделах отказов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/175) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: уточнение разделов о Chaos Mesh](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/174) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: сокращение абзаца о e2e в разделе «Отказоустойчивость»](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/173) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: перенос итога e2e в e2e/README.md](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/172) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: объединение методик и замеров сценариев в подразделы](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/171) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: замена инфинитивов в разделах отказов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/175) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [docs: уточнение разделов о Chaos Mesh](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/174) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [docs: сокращение абзаца о e2e в разделе «Отказоустойчивость»](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/173) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [docs: перенос итога e2e в e2e/README.md](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/172) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [docs: объединение методик и замеров сценариев в подразделы](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/171) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
 
 ### ⭐ Recent Stars
 
-- [annetutil/annet](https://github.com/annetutil/annet) - Python network automation framework for generating, diffing, and deploying multi-vendor device configurations from NetBox and other Sources of Truth. (today)
-- [google-research/harness2](https://github.com/google-research/harness2) -  (3 days ago)
+- [annetutil/annet](https://github.com/annetutil/annet) - Python network automation framework for generating, diffing, and deploying multi-vendor device configurations from NetBox and other Sources of Truth. (1 day ago)
+- [google-research/harness2](https://github.com/google-research/harness2) -  (4 days ago)
 - [rokartur/rscode](https://github.com/rokartur/rscode) - Visual Studio Code, rebuilt in Rust (1 week ago)
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team (1 week ago)
 - [fluxcd/flux-mirror](https://github.com/fluxcd/flux-mirror) - Flux CLI plugin for mirroring Helm charts and OCI artifacts across registries (1 week ago)
