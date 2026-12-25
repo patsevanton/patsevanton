@@ -169,11 +169,11 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
-- [fix: перевод groundhog2k и Valkey на PodMonitor чартов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/195) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [fix: исключение навыка hunt-file-upload из установки](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/112) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [docs: приведение e2e README и DESIGN в соответствие с кодом](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/194) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: пояснение формулировок в таблице отказоустойчивости](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/193) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: детальное объяснение периодического разброса DNS-окна](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/192) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [e2e: замер времени жизни неотвечающего IP CoreDNS в Endpoints](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/202) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: сокращение пояснений о скрейпе и замерах в README](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/201) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: уточнение комментариев о DNS в Sentinel и PodMonitor](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/200) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: переформатирование комментариев о DNS и PodMonitor](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/199) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: актуализация комментария про DNS и Sentinel](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/197) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 
 ### ⭐ Recent Stars
 
