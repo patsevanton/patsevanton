@@ -163,25 +163,25 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 - [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
 - [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (2 days ago)
-- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (4 days ago)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (3 days ago)
+- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (5 days ago)
 - [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.1.1 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 week ago)
 
 ### 🔨 My recent Pull Requests
 
-- [e2e: повторы zone plain/nodelocal и проверка разницы 162,7 против 21,5 с](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/191) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: добавление AGENTS.md и CONTRIBUTING.md](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/109) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [разбор DNS-окна #168, сырые отсчёты пробы и выбор узла CoreDNS](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/186) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [docs: расшифровка T0 в README](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/185) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [docs: замена абсолютных времён в README на относительные](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/184) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [fix: перевод groundhog2k и Valkey на PodMonitor чартов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/195) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [fix: исключение навыка hunt-file-upload из установки](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/112) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
+- [docs: приведение e2e README и DESIGN в соответствие с кодом](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/194) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: пояснение формулировок в таблице отказоустойчивости](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/193) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: детальное объяснение периодического разброса DNS-окна](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/192) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 
 ### ⭐ Recent Stars
 
-- [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) - Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. (1 day ago)
-- [mokevnin/dbcleaner](https://github.com/mokevnin/dbcleaner) - Put a PostgreSQL database back to its baseline after each Go test: transaction, truncation and deletion strategies (1 day ago)
-- [jdx/mise](https://github.com/jdx/mise) - dev tools, env vars, task runner (1 day ago)
-- [annetutil/annet](https://github.com/annetutil/annet) - Python network automation framework for generating, diffing, and deploying multi-vendor device configurations from NetBox and other Sources of Truth. (2 days ago)
-- [google-research/harness2](https://github.com/google-research/harness2) -  (5 days ago)
+- [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) - Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. (2 days ago)
+- [mokevnin/dbcleaner](https://github.com/mokevnin/dbcleaner) - Put a PostgreSQL database back to its baseline after each Go test: transaction, truncation and deletion strategies (2 days ago)
+- [jdx/mise](https://github.com/jdx/mise) - dev tools, env vars, task runner (2 days ago)
+- [annetutil/annet](https://github.com/annetutil/annet) - Python network automation framework for generating, diffing, and deploying multi-vendor device configurations from NetBox and other Sources of Truth. (3 days ago)
+- [google-research/harness2](https://github.com/google-research/harness2) -  (6 days ago)
 
 ### 👯 Check out some of my recent followers
 
