@@ -169,11 +169,11 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
+- [fix: устранение гонки STOPPED и ошибок restore-манифестов (issues 132, 133, 140)](https://github.com/patsevanton/k8s-postgresql-lab/pull/148) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: вынос технических деталей из README.md в docs/](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/204) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: форматирование README.md и уточнение комментария dnsConfig](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/203) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 - [e2e: замер времени жизни неотвечающего IP CoreDNS в Endpoints](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/202) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 - [docs: сокращение пояснений о скрейпе и замерах в README](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/201) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: уточнение комментариев о DNS в Sentinel и PodMonitor](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/200) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: переформатирование комментариев о DNS и PodMonitor](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/199) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: актуализация комментария про DNS и Sentinel](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/197) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 
 ### ⭐ Recent Stars
 
