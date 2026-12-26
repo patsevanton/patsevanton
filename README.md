@@ -169,11 +169,11 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
-- [docs: треугольная топология и сокращение подписей сетевых схем](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/231) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: разделение схемы сети между зонами на потерю и деградацию](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/229) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: уточнение профилей замеров и чистка ссылок](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/228) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: разделение dns-path.svg на путь и таймлайн](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/227) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: перенос строк и удаление ссылки на #1978 в e2e/DESIGN.md](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/225) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: замеры отказа зоны, деградации сети и FQDN groundhog2k](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/245) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: уточнение формулировок раздела об отказе зоны](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/242) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: перенос подписей из SVG в README и правка схем отказов](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/241) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: удаление дублирующей SVG и вывода раздела отказа зоны](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/239) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [feat: проверка возврата пода в test_failover](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/238) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 
 ### ⭐ Recent Stars
 
