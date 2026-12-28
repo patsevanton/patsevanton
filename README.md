@@ -163,25 +163,25 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 - [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
 - [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
+- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (2 days ago)
-- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (1 week ago)
 - [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 week ago)
 
 ### 🔨 My recent Pull Requests
 
-- [docs: оптимизация глобальных инструкций AGENTS.md](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/117) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [redis: add dnsConfig support to pod template](https://github.com/groundhog2k/helm-charts/pull/1642) on [groundhog2k/helm-charts](https://github.com/groundhog2k/helm-charts) (today)
-- [feat: включение FQDN-анонса groundhog2k по умолчанию](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/252) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [fix: пересылка обратных зон NodeLocal в CoreDNS и порядок установки Chaos Mesh](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/251) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [e2e: правки по вопросам review #249 про NodeLocal и Cilium LRP](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/250) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
+- [docs: фиксация методики честного сравнения при отказе узла](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/257) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: удаление отдельного упоминания redis-groundhog2k из dns-fqdn.svg](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/256) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: актуализация текста под FQDN-профиль redis-groundhog2k](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/255) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [feat(cdn): add yandex_cdn_raw_logs resource](https://github.com/yandex-cloud/terraform-provider-yandex/pull/641) on [yandex-cloud/terraform-provider-yandex](https://github.com/yandex-cloud/terraform-provider-yandex) (today)
+- [docs: результат отказа узла redis-groundhog2k в FQDN-режиме (issue #253)](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/254) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 
 ### ⭐ Recent Stars
 
+- [frizzoot/Scuro](https://github.com/frizzoot/Scuro) - A lightweight, security-focused microVM engine for Linux. (today)
+- [coleam00/dark-factory-experiment](https://github.com/coleam00/dark-factory-experiment) - A repository that ships its own code. AI workflows triage issues, implement them, review, and auto-merge with no human reading the diff. Runs on Archon. The app it maintains is a cited RAG chat over YouTube transcripts, live at chat.dynamous.ai. (today)
+- [DUBSOpenHub/dark-factory](https://github.com/DUBSOpenHub/dark-factory) - 🏭 Agentic dark factory for AI building with sealed-envelope testing (today)
+- [hes4mak/HelmTrace](https://github.com/hes4mak/HelmTrace) - A Kubernetes Security &amp; Assurance CLI for Helm chart analysis, live cluster auditing, network misconfiguration detection, runtime evidence analysis, and container image vulnerability scanning. (today)
 - [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions. (1 day ago)
-- [obliqueco/elaris](https://github.com/obliqueco/elaris) - Elaris web browser (2 days ago)
-- [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) - Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. (5 days ago)
-- [mokevnin/dbcleaner](https://github.com/mokevnin/dbcleaner) - Put a PostgreSQL database back to its baseline after each Go test: transaction, truncation and deletion strategies (5 days ago)
-- [jdx/mise](https://github.com/jdx/mise) - dev tools, env vars, task runner (5 days ago)
 
 ### 👯 Check out some of my recent followers
 
