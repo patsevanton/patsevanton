@@ -161,19 +161,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (2 days ago)
 - [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (1 week ago)
 - [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 week ago)
 
 ### 🔨 My recent Pull Requests
 
+- [docs: оптимизация глобальных инструкций AGENTS.md](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/117) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
+- [redis: add dnsConfig support to pod template](https://github.com/groundhog2k/helm-charts/pull/1642) on [groundhog2k/helm-charts](https://github.com/groundhog2k/helm-charts) (today)
+- [feat: включение FQDN-анонса groundhog2k по умолчанию](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/252) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
 - [fix: пересылка обратных зон NodeLocal в CoreDNS и порядок установки Chaos Mesh](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/251) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
 - [e2e: правки по вопросам review #249 про NodeLocal и Cilium LRP](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/250) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [e2e: перевод NodeLocal DNSCache на Helm-чарт с CiliumLocalRedirectPolicy](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/248) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
-- [fix: перевод плагина redact на API opencode v2](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/116) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (1 day ago)
-- [docs: ответ на issues #243, #244 и #246](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/247) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (1 day ago)
 
 ### ⭐ Recent Stars
 
