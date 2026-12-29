@@ -161,32 +161,32 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
-- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
 - [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (2 days ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
+- [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) - Стенд для сравнения Redis и Valkey в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (3 days ago)
 - [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 week ago)
 
 ### 🔨 My recent Pull Requests
 
-- [docs: фиксация методики честного сравнения при отказе узла](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/257) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: удаление отдельного упоминания redis-groundhog2k из dns-fqdn.svg](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/256) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [docs: актуализация текста под FQDN-профиль redis-groundhog2k](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/255) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
-- [feat(cdn): add yandex_cdn_raw_logs resource](https://github.com/yandex-cloud/terraform-provider-yandex/pull/641) on [yandex-cloud/terraform-provider-yandex](https://github.com/yandex-cloud/terraform-provider-yandex) (today)
-- [docs: результат отказа узла redis-groundhog2k в FQDN-режиме (issue #253)](https://github.com/patsevanton/k8s-redis-valkey-lab/pull/254) on [patsevanton/k8s-redis-valkey-lab](https://github.com/patsevanton/k8s-redis-valkey-lab) (today)
+- [docs: добавление инструкции по удалению стенда](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/52) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [chore: перенос values-файлов в helm/ и удаление TODO.md](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/51) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [docs: сокращение дублей в README.md](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/50) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [docs: вынос INFRASTRUCTURE.md в docs/](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/49) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [docs: добавление SVG-схем стенда и .openidea/.gitignore](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/48) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
 
 ### ⭐ Recent Stars
 
-- [frizzoot/Scuro](https://github.com/frizzoot/Scuro) - A lightweight, security-focused microVM engine for Linux. (today)
-- [coleam00/dark-factory-experiment](https://github.com/coleam00/dark-factory-experiment) - A repository that ships its own code. AI workflows triage issues, implement them, review, and auto-merge with no human reading the diff. Runs on Archon. The app it maintains is a cited RAG chat over YouTube transcripts, live at chat.dynamous.ai. (today)
-- [DUBSOpenHub/dark-factory](https://github.com/DUBSOpenHub/dark-factory) - 🏭 Agentic dark factory for AI building with sealed-envelope testing (today)
-- [hes4mak/HelmTrace](https://github.com/hes4mak/HelmTrace) - A Kubernetes Security &amp; Assurance CLI for Helm chart analysis, live cluster auditing, network misconfiguration detection, runtime evidence analysis, and container image vulnerability scanning. (today)
-- [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions. (1 day ago)
+- [frizzoot/Scuro](https://github.com/frizzoot/Scuro) - A lightweight, security-focused microVM engine for Linux. (1 day ago)
+- [coleam00/dark-factory-experiment](https://github.com/coleam00/dark-factory-experiment) - A repository that ships its own code. AI workflows triage issues, implement them, review, and auto-merge with no human reading the diff. Runs on Archon. The app it maintains is a cited RAG chat over YouTube transcripts, live at chat.dynamous.ai. (1 day ago)
+- [DUBSOpenHub/dark-factory](https://github.com/DUBSOpenHub/dark-factory) - 🏭 Agentic dark factory for AI building with sealed-envelope testing (1 day ago)
+- [hes4mak/HelmTrace](https://github.com/hes4mak/HelmTrace) - A Kubernetes Security &amp; Assurance CLI for Helm chart analysis, live cluster auditing, network misconfiguration detection, runtime evidence analysis, and container image vulnerability scanning. (1 day ago)
+- [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions. (2 days ago)
 
 ### 👯 Check out some of my recent followers
 
+- [murapadev](https://github.com/murapadev)
 - [dbrrt](https://github.com/dbrrt)
 - [reda126](https://github.com/reda126)
 - [sameerahadeajayi-cmd](https://github.com/sameerahadeajayi-cmd)
 - [vadimisakanov](https://github.com/vadimisakanov)
-- [notabiguser](https://github.com/notabiguser)
