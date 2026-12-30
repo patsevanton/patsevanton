@@ -93,6 +93,7 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### Articles on Habr
 
+- [Redis и Valkey в Kubernetes: отказоустойчивость Sentinel, кластерного режима](https://habr.com/ru/articles/1126872/) — Dec 2026
 - [Coroot: eBPF-профилирование, логи, трейсы в приложениях в kubernetes](https://habr.com/ru/articles/1087316/) — Sep 2026
 - [Алерты по ошибкам и panic из логов приложений в k8s: VictoriaLogs + vmalert + Alertmanager → Telegram](https://habr.com/ru/articles/1083198/) — Sep 2026
 - [Kaniko vs BuildKit vs Buildah: замеряем время, CPU и память сборки в кластере](https://habr.com/ru/articles/1079670/) — Sep 2026
