@@ -170,24 +170,24 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
-- [ci: добавление pre-commit с линтерами](https://github.com/patsevanton/k8s-postgresql-lab/pull/167) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [chore: добавление .openidea в .gitignore](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/124) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
-- [ci: активация pre-commit и добавление линтеров в CI](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic/pull/63) on [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) (today)
-- [test: e2e-прогоны на БД 100 ГиБ и сценарий отказа узла](https://github.com/patsevanton/k8s-postgresql-lab/pull/166) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [ci: активация .pre-commit-config.yaml с shellcheck, tflint, hadolint и gofmt](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/66) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [fix: настройка профиля 15k и фиксация результатов #42–#50](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/53) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
+- [docs: удаление исходных данных графиков и прогона на 50 ГиБ](https://github.com/patsevanton/k8s-postgresql-lab/pull/179) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [refactor: смена дефолта --target-gib на 100 ГиБ](https://github.com/patsevanton/k8s-postgresql-lab/pull/178) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: разделение stand.md на отдельные страницы](https://github.com/patsevanton/k8s-postgresql-lab/pull/176) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
+- [docs: переработка README в статью о результатах хаоса](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/67) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
 
 ### ⭐ Recent Stars
 
+- [ccd97/SystemDesign.ai](https://github.com/ccd97/SystemDesign.ai) - AI-powered system design mock interviewer (today)
+- [tGhattas/sysdesign-board](https://github.com/tGhattas/sysdesign-board) - Hand-drawn whiteboard for system design mock interviews — an MCP server that lets Claude or ChatGPT watch your board, talk with you, and give feedback. (today)
 - [frizzoot/Scuro](https://github.com/frizzoot/Scuro) - A lightweight, security-focused microVM engine for Linux. (4 days ago)
 - [coleam00/dark-factory-experiment](https://github.com/coleam00/dark-factory-experiment) - A repository that ships its own code. AI workflows triage issues, implement them, review, and auto-merge with no human reading the diff. Runs on Archon. The app it maintains is a cited RAG chat over YouTube transcripts, live at chat.dynamous.ai. (4 days ago)
 - [DUBSOpenHub/dark-factory](https://github.com/DUBSOpenHub/dark-factory) - 🏭 Agentic dark factory for AI building with sealed-envelope testing (4 days ago)
-- [hes4mak/HelmTrace](https://github.com/hes4mak/HelmTrace) - A Kubernetes Security &amp; Assurance CLI for Helm chart analysis, live cluster auditing, network misconfiguration detection, runtime evidence analysis, and container image vulnerability scanning. (4 days ago)
-- [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions. (5 days ago)
 
 ### 👯 Check out some of my recent followers
 
-- [dbrrt](https://github.com/dbrrt)
 - [reda126](https://github.com/reda126)
 - [sameerahadeajayi-cmd](https://github.com/sameerahadeajayi-cmd)
 - [vadimisakanov](https://github.com/vadimisakanov)
 - [notabiguser](https://github.com/notabiguser)
+- [soul-abhi](https://github.com/soul-abhi)
