@@ -162,27 +162,27 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
-- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (today)
-- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.1.1 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (today)
-- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 day ago)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.1.1 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
+- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
-- [docs: удаление старых прогонов и фиксация профиля 300 приложений](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/49) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
-- [docs: переработка SVG-схемы потоков и игнор .openidea](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/48) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
-- [docs: перестройка README в статью и перенос деталей в приложения](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/46) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
-- [docs: удаление выполненного TODO и ссылки на него](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/45) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
-- [fix: исправление зависания SG-прогона и штатный прогон 31 декабря](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/62) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
+- [docs: удаление старых прогонов и фиксация профиля 300 приложений](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/49) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (1 day ago)
+- [docs: переработка SVG-схемы потоков и игнор .openidea](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/48) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (1 day ago)
+- [docs: перестройка README в статью и перенос деталей в приложения](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/46) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (1 day ago)
+- [docs: удаление выполненного TODO и ссылки на него](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/45) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (1 day ago)
+- [fix: исправление зависания SG-прогона и штатный прогон 31 декабря](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/62) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (1 day ago)
 
 ### ⭐ Recent Stars
 
-- [frizzoot/Scuro](https://github.com/frizzoot/Scuro) - A lightweight, security-focused microVM engine for Linux. (3 days ago)
-- [coleam00/dark-factory-experiment](https://github.com/coleam00/dark-factory-experiment) - A repository that ships its own code. AI workflows triage issues, implement them, review, and auto-merge with no human reading the diff. Runs on Archon. The app it maintains is a cited RAG chat over YouTube transcripts, live at chat.dynamous.ai. (3 days ago)
-- [DUBSOpenHub/dark-factory](https://github.com/DUBSOpenHub/dark-factory) - 🏭 Agentic dark factory for AI building with sealed-envelope testing (3 days ago)
-- [hes4mak/HelmTrace](https://github.com/hes4mak/HelmTrace) - A Kubernetes Security &amp; Assurance CLI for Helm chart analysis, live cluster auditing, network misconfiguration detection, runtime evidence analysis, and container image vulnerability scanning. (3 days ago)
-- [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions. (4 days ago)
+- [frizzoot/Scuro](https://github.com/frizzoot/Scuro) - A lightweight, security-focused microVM engine for Linux. (4 days ago)
+- [coleam00/dark-factory-experiment](https://github.com/coleam00/dark-factory-experiment) - A repository that ships its own code. AI workflows triage issues, implement them, review, and auto-merge with no human reading the diff. Runs on Archon. The app it maintains is a cited RAG chat over YouTube transcripts, live at chat.dynamous.ai. (4 days ago)
+- [DUBSOpenHub/dark-factory](https://github.com/DUBSOpenHub/dark-factory) - 🏭 Agentic dark factory for AI building with sealed-envelope testing (4 days ago)
+- [hes4mak/HelmTrace](https://github.com/hes4mak/HelmTrace) - A Kubernetes Security &amp; Assurance CLI for Helm chart analysis, live cluster auditing, network misconfiguration detection, runtime evidence analysis, and container image vulnerability scanning. (4 days ago)
+- [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions. (5 days ago)
 
 ### 👯 Check out some of my recent followers
 
