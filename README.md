@@ -170,11 +170,11 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 🔨 My recent Pull Requests
 
+- [chaos-report: полные окна изоляции и проверка документов по ID](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/79) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
 - [fix: настройка профиля 15k и фиксация результатов #42–#50](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/53) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
 - [docs: удаление исходных данных графиков и прогона на 50 ГиБ](https://github.com/patsevanton/k8s-postgresql-lab/pull/179) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 - [refactor: смена дефолта --target-gib на 100 ГиБ](https://github.com/patsevanton/k8s-postgresql-lab/pull/178) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
 - [docs: разделение stand.md на отдельные страницы](https://github.com/patsevanton/k8s-postgresql-lab/pull/176) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (today)
-- [docs: переработка README в статью о результатах хаоса](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/67) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (today)
 
 ### ⭐ Recent Stars
 
