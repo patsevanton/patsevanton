@@ -162,19 +162,19 @@ How a Go application behaves during a PostgreSQL master switchover in Yandex Clo
 
 ### 👷 Check out what I'm currently working on
 
-- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (1 day ago)
-- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (1 day ago)
-- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
+- [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) - Плейбук для автоматической настройки Ubuntu-ноутбука под DevOps: от чистого дистрибутива до рабочего окружения.  Resources (today)
+- [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) - Нагрузочное тестирование алертами большим кол-вом алертов в victoriametrics (today)
+- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (today)
 - [patsevanton/sentry-v37-yc-k8s-elastic](https://github.com/patsevanton/sentry-v37-yc-k8s-elastic) - Проект развёртывания Sentry v37.1.1 в Yandex Cloud на Kubernetes с использованием внутреннего Elastic для nodestore, а также Kafka, PostgreSQL и Redis в составе инфраструктуры. (1 day ago)
-- [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) - Стенд отказоустойчивости Elasticsearch: два кластера, поочерёдная изоляция зон и сбои сети, оценка доступности поиска/индексации без потери документов. (1 day ago)
+- [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) - Стенд для сравнения Postgresql в Kubernetes: Helm-чарты и операторы, функциональность, отказоустойчивость, актуальность версий. (1 day ago)
 
 ### 🔨 My recent Pull Requests
 
-- [chaos-report: полные окна изоляции и проверка документов по ID](https://github.com/patsevanton/elastic-chaos-monkey-mixed/pull/79) on [patsevanton/elastic-chaos-monkey-mixed](https://github.com/patsevanton/elastic-chaos-monkey-mixed) (1 day ago)
-- [fix: настройка профиля 15k и фиксация результатов #42–#50](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/53) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (1 day ago)
-- [docs: удаление исходных данных графиков и прогона на 50 ГиБ](https://github.com/patsevanton/k8s-postgresql-lab/pull/179) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
-- [refactor: смена дефолта --target-gib на 100 ГиБ](https://github.com/patsevanton/k8s-postgresql-lab/pull/178) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
-- [docs: разделение stand.md на отдельные страницы](https://github.com/patsevanton/k8s-postgresql-lab/pull/176) on [patsevanton/k8s-postgresql-lab](https://github.com/patsevanton/k8s-postgresql-lab) (1 day ago)
+- [docs: уточнение раздела о кардинальности](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/58) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
+- [chore: уменьшение доли тяжёлых правил до 15 на приложение](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/57) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
+- [docs: порядок классов правил в разделе «Правила и параллелизм»](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/56) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
+- [docs: синхронизация цветов алертов в rule-profile.svg](https://github.com/patsevanton/performance-test-alerts-victoriametrics/pull/55) on [patsevanton/performance-test-alerts-victoriametrics](https://github.com/patsevanton/performance-test-alerts-victoriametrics) (today)
+- [fix: исправление URL архива tcping](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation/pull/126) on [patsevanton/ansible-for-ubuntu-devops-workstation](https://github.com/patsevanton/ansible-for-ubuntu-devops-workstation) (today)
 
 ### ⭐ Recent Stars
 
